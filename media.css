@@ -1,0 +1,45 @@
+@media screen and (min-width:480px) {
+    body{
+        padding: 10px;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: rgb(192, 239, 255);
+        font-size: small;
+    }
+h1{border-bottom: 2px solid rgb(24, 16, 82);
+    color: rgb(54, 57, 19);
+}
+p{
+    color: rgb(66, 124, 76);
+}
+}
+@media screen and (min-width:768px) {
+    body{
+        text-align: center;
+        padding: 20px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        background-color: rgb(203, 250, 203);
+        font-size: medium;
+    }
+h1{border-bottom: 3px solid rgb(12, 73, 12);
+    color: rgb(25, 66, 83);
+}
+p{
+    color: rgb(14, 77, 74);
+}
+}
+@media screen and (min-width:1200px) {
+    body{
+        padding: 40px;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace; 
+        background-color: rgb(255, 192, 192);
+        font-size: x-large;
+    }
+h1{border-bottom: 4px solid rgb(255, 100, 175);
+    color: rgb(87, 1, 11);
+}
+p{
+    color: rgb(111, 8, 58);
+}
+}
